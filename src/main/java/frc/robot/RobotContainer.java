@@ -194,35 +194,17 @@ public static final InterpolatedPS4Gamepad driverPad = new InterpolatedPS4Gamepa
             )
         );
 
-      
-        
+     
 
+        operatorPad.rightTrigger().whileTrue (new RightBranchPathfinding(drivetrain));
 
-      
-
-        driverR2.whileTrue (new RightBranchPathfinding(drivetrain));
-
-
-        driverL2.whileTrue (new LeftBranchPathFinding(drivetrain));
-
-        
-
-
-        // driverSquare.onTrue (new PathFindToProcessor()); 
-
-        // driverCircle.onTrue (drivetrain.new ResetOdometry(drivetrain, new Pose2d(3.192, 4.005, Rotation2d.fromDegrees(0))));
-
-        // driverX.whileTrue(new SetClawIntakeAlgae());
-
-        // driverTriangle.whileTrue(new SetClawRelease());
-
+        operatorPad.leftTrigger().whileTrue(new LeftBranchPathFinding(drivetrain));
     
-        driverOptions.onTrue(drivetrain.runOnce(() -> drivetrain.seedFieldCentric()));
+        operatorPad.start().onTrue(drivetrain.runOnce(() -> drivetrain.seedFieldCentric()));
 
 
         // driverShare.toggleOnTrue(new SetClimbManualOverride());
 
-        // drivetrain.registerTelemetry(logger::telemeterize); // Commented out as Logger does not have telemeterize method
 
 
 

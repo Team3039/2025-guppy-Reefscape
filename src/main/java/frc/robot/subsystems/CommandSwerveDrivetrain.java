@@ -244,13 +244,10 @@ public class CommandSwerveDrivetrain extends TunerSwerveDrivetrain implements Su
 
 
         cameraPoses[0] = grabPose("limelight-left");
-       cameraPoses[1] = grabPose("limelight-right");
+       cameraPoses[1] = grabPose("limelight-");
 
-
-// ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ change this in 3rd 
-
-
-
+//left
+//limelight-right
 
         if (cameraPoses[0] == null && cameraPoses[1] == null) {
             bestCamera = -1;

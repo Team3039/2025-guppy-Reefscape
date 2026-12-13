@@ -68,7 +68,7 @@ public class RightBranchPathfinding extends Command {
 
     // System.out.println("LeftBranchPathFinding initialize called.");
 
-            int aprilTagID = (int) LimelightHelpers.getFiducialID("limelight");
+            int aprilTagID = (int) LimelightHelpers.getFiducialID("limelight-left");
     
       switch (aprilTagID) {
       // Blue alliance tags
